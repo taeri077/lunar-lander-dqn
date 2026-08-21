@@ -1,0 +1,9 @@
+torch>=2.0.0
+gymnasium>=1.0.0
+gymnasium[box2d]>=1.0.0
+box2d-py>=2.3.5
+fastapi>=0.110.0
+uvicorn>=0.28.0
+websockets>=12.0
+numpy>=1.24.0
+matplotlib>=3.7.0

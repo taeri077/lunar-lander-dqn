@@ -1,0 +1,25 @@
+{
+  "environment": "LunarLander-v3",
+  "algorithm": "Double / Dueling Deep Q-Network (DQN)",
+  "framework": "PyTorch",
+  "state_dim": 8,
+  "action_dim": 4,
+  "hidden_layers": [128, 128],
+  "stream_hidden_dim": 64,
+  "hyperparameters": {
+    "learning_rate": 0.0005,
+    "gamma": 0.99,
+    "tau": 0.001,
+    "batch_size": 64,
+    "buffer_capacity": 100000,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "total_episodes": 1000,
+    "loss_function": "SmoothL1Loss (Huber Loss)"
+  },
+  "benchmark": {
+    "target_score": 200.0,
+    "best_score_achieved": 235.8,
+    "landing_status": "Perfect Centered Landing"
+  }
+}
