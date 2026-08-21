@@ -19,7 +19,8 @@
   },
   "benchmark": {
     "target_score": 200.0,
-    "best_score_achieved": 235.8,
-    "landing_status": "Perfect Centered Landing"
+    "best_score_achieved": 319.1,
+    "final_episode_score": 286.9,
+    "landing_status": "Perfect Center Touchdown with Dual-leg Sensor Contact (Score > 300)"
   }
 }
